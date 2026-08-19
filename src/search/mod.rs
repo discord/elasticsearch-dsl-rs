@@ -27,6 +27,7 @@ pub mod suggesters;
 pub use self::aggregations::*;
 pub use self::highlight::*;
 pub use self::params::*;
+pub use self::queries::Origin;
 pub use self::queries::params::*;
 pub use self::queries::*;
 pub use self::request::*;
